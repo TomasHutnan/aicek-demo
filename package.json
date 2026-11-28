@@ -1,0 +1,20 @@
+{
+  "name": "aicek-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "aicek": "aicek",
+    "gate": "aicek verify",
+    "gate:ui": "aicek ui"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "5.1.2",
+    "ai-cek": "https://github.com/TomasHutnan/telit-4-ae/releases/download/v0.2.2/ai-cek-0.2.2.tgz",
+    "typescript": "6.0.2",
+    "vitest": "5.1.2"
+  }
+}
